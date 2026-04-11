@@ -1,6 +1,6 @@
 # Node Architecture
 
-This project structures the files/folders, so that it can be built up for complex system with simple example code.
+This project has foundational files/folders structure, which can be used as a template to build complex system with simple example code.
 
 <strong>Below is the core of the architecture:</strong><br/>
 
