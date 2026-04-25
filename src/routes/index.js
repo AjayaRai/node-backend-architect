@@ -1,5 +1,6 @@
 const express = require("express");
 const userRoutes = require("./user.routes");
+const itemRoutes = require("./item.routes");
 
 const router = express.Router();
 
@@ -11,5 +12,6 @@ router.get("/health", (req, res) => {
 });
 
 router.use("/users", userRoutes);
+router.use("/items", itemRoutes);
 
 module.exports = router;
